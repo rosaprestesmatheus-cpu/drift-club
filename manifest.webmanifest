@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Drift Club — Dockyard Loop",
+  "short_name": "Drift Club",
+  "description": "Jogo 3D de drift para celular com direção por inclinação.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101923",
+  "theme_color": "#111923",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

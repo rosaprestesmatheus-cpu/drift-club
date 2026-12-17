@@ -1,0 +1,5 @@
+Asphalt Pit Lane — Poly Haven (Dimitrios Savva), licença CC0
+Página do asset: https://polyhaven.com/a/asphalt_pit_lane
+Texturas incluídas: mapas de cor, normal GL e roughness, redimensionados para 1024 px e comprimidos para o jogo móvel.
+Licença Poly Haven: https://polyhaven.com/license
+Three.js r160 — licença MIT; texto da licença em THREE-LICENSE.txt.

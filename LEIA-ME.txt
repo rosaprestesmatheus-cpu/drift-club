@@ -1,0 +1,15 @@
+DRIFT CLUB — Dockyard Loop
+
+JOGO
+Abra o link do jogo em HTTPS no navegador do celular e toque em ENTRAR NA PISTA. O jogo pede acesso ao sensor de movimento para dirigir inclinando o telefone. Segure ACELERAR para ganhar velocidade, FREIO para reduzir e FREIO DE MÃO para iniciar o drift. Jogue com a tela na horizontal.
+
+INSTALAR COMO APP
+No Android/Chrome, abra o link online, toque no menu do navegador e escolha “Instalar app” ou “Adicionar à tela inicial”. O jogo foi configurado para abrir em paisagem e guardar os assets para uso offline depois da primeira abertura. Em alguns iPhones, use Compartilhar > Adicionar à Tela de Início; a rotação pode precisar ser ajustada manualmente.
+
+CONTROLES DE COMPUTADOR
+PC: ↑ acelera, ↓ freia, ←/→ viram; Espaço: freio de mão. WASD também funciona como alternativa. No celular, incline o aparelho para esterçar e use os botões na tela.
+
+ASSETS E LICENÇAS
+- Asfalto PBR (cor, normal e roughness): “Asphalt Pit Lane”, Poly Haven, CC0 — https://polyhaven.com/a/asphalt_pit_lane
+- Motor 3D Three.js r160 — licença MIT, incluída em THREE-LICENSE.txt.
+- Carro e cenário: modelos geométricos criados para este jogo.
